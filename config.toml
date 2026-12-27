@@ -1,78 +1,23 @@
 # My configuration
-baseurl      = "localhost"
-title        = "My Blog"
-locale = 'en-US'
-theme        = "hello-friend-ng"
+baseURL = "https://wingoflife.net"
+title       = "Wing of Life"
+locale      = 'en-US'
+theme       = "your-theme-name"
 
 # For Github Pages deploy
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
 
-# Everything below is from the README example
-pagination.pagerSize     = 10
-
-[params]
-  dateform        = "Jan 2, 2006"
-  dateformShort   = "Jan 2"
-  dateformNum     = "2006-01-02"
-  dateformNumTime = "2006-01-02 15:04"
-
-  # Subtitle for home
-  homeSubtitle = "By AG"
-
-  # Set disableReadOtherPosts to true in order to hide the links to other posts.
-  disableReadOtherPosts = false
-
-  # Enable sharing buttons, if you like
-  enableSharingButtons = true
-  
-  # Show a global language switcher in the navigation bar
-  enableGlobalLanguageMenu = true
-
-  # Metadata mostly used in document's head
-  description = "My new homepage or blog"
-  keywords = "homepage, blog"
-  images = [""]
-
-[taxonomies]
-  tag      = "tags"
-  category = "categories"
-
-[languages]
-  [languages.en]
-    title = "Wing of Life"
-    keywords = ""
-    copyright = '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>'
-    readOtherPosts = "Read other posts"
-
-  [languages.en.params]
-    subtitle  = "A simple theme for Hugo"
-
-    [languages.en.params.logo]
-      logoText = "home"
-      logoHomeLink = "/"
-    # or
-    #
-    # path = "/img/your-example-logo.svg"
-    # alt = "Your example logo alt text"
-
-  # And you can even create generic menu
-    
+[menu]
   [[menu.main]]
     identifier = "directory"
-    name       = "Directory"
-    url        = "/directory"
-
-  # and submenus
-  [[menu.main]]
-    identifier  = "parent"
-    name        = "Parent"
-    url         = "/parent"
-    hasChildren = true
+    name = "Directory"
+    url = "/directory"
+    weight = 10
 
   [[menu.main]]
-    identifier  = "child"
-    name        = "Child"
-    url         = "/parent/child"
-    parent      = "parent"
+    identifier = "about"
+    name = "About"
+    url = "/about"
+    weight = 20
