@@ -1,7 +1,7 @@
 # My configuration
 baseurl      = "localhost"
 title        = "My Blog"
-languageCode = "en-us"
+locale = 'en-US'
 theme        = "hello-friend-ng"
 
 # For Github Pages deploy
