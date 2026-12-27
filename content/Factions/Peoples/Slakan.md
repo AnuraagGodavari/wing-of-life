@@ -1,0 +1,3 @@
+# Slakan
+
+The Slakan were an ethnoreligious group who were masters of technology in the early history of the Wing of Life, and likely much earlier in the latter days of Earth-centric civilization.  They, together with the great Terraforming Fleets, are responsible for the seeding of the worlds of the Wing of Life for habitation, as well as guiding humanity to the region and through an epoch of colonization and civilization building. They accomplished all this through their use of highly advanced technology, including but not limited to cybernetics, which are still largely incomprehensible to the people of the Wing of Life and which they claimed to require immense mental discipline to use safely. They disappeared around [1000 KY](../../History/Sambalic%20Calendar.md).
