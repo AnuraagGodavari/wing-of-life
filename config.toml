@@ -14,11 +14,6 @@ theme       = "open-space"
     dir = ':cacheDir/images'
 
 [menu]
-  [[menu.main]]
-    identifier = "directory"
-    name = "Directory"
-    url = "/directory"
-    weight = 10
 
   [[menu.main]]
     identifier = "about"
