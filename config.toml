@@ -1,8 +1,9 @@
 # My configuration
-baseURL = "https://wingoflife.net"
-title       = "Wing of Life"
-locale      = 'en-US'
-theme       = "your-theme-name"
+baseURL       = "https://wingoflife.net"
+title         = "Wing of Life"
+locale        = 'en-US'
+theme         = "open-space"
+colorscheme   = "dark-mode"
 
 # For Github Pages deploy
 [caches]
