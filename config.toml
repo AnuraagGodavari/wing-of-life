@@ -1,5 +1,6 @@
 # My configuration
-baseURL     = "https://wingoflife.net"
+# baseURL     = "https://wingoflife.net"
+baseUrl     = "https://anuraaggodavari.github.io/wing-of-life"
 title       = "Wing of Life"
 locale      = 'en-US'
 theme       = "open-space"
@@ -24,3 +25,10 @@ theme       = "open-space"
     name = "About"
     url = "/about"
     weight = 20
+
+# This allows links to work when testing locally without forcing them to prepend a '../'. This has no ill effects when deployed remotely.
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderHooks]
+      [markup.goldmark.renderHooks.link]
+        useEmbedded = 'always'
