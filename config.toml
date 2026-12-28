@@ -1,5 +1,6 @@
 # My configuration
-baseURL     = "https://wingoflife.net"
+# baseURL     = "https://wingoflife.net"
+baseUrl     = "https://anuraaggodavari.github.io/wing-of-life"
 title       = "Wing of Life"
 locale      = 'en-US'
 theme       = "open-space"
