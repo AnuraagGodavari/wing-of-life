@@ -1,24 +1,97 @@
 /* LAYOUT */
 
 :root {
-  --text-color: #3c3836;
-  --background-color: #ebdbb2;
-  --link-color: #076678;
-  --visited-color: #8f3f71;
+
+  /* Gruvbox Light Palette*/
+
+  --bg_h-light: #f9f5d7;
+  --bg-light:   #fbf1c7;
+  --bg_s-light: #f2e5bc;
+  --bg1-light:  #ebdbb2;
+  --bg2-light:  #d5c4a1;
+  --bg3-light:  #bdae93;
+  --bg4-light:  #a89984;
+
+  --fg-light:  #282828;
+  --fg1-light: #3c3836;
+  --fg2-light: #504945;
+  --fg3-light: #665c54;
+  --fg4-light: #7c6f64;
+
+  --red-light:    #9d0006;
+  --green-light:  #79740e;
+  --yellow-light: #b57614;
+  --blue-light:   #076678;
+  --purple-light: #8f3f71;
+  --aqua-light:   #427b58;
+  --orange-light: #af3a03;
+  --gray-light:   #928374;
+
+  --red-dim-light:    #cc2412;
+  --green-dim-light:  #98971a;
+  --yellow-dim-light: #d79921;
+  --blue-dim-light:   #458598;
+  --purple-dim-light: #b16286;
+  --aqua-dim-light:   #689d6a;
+  --orange-dim-light: #d65d0e;
+  --gray-dim-light:   #7c6f64;
+
+  /* Gruvbox Dark Palette */
+
+  --bg_h-dark: #1d2021;
+  --bg-dark:   #282828;
+  --bg_s-dark: #32302f;
+  --bg1-dark:  #3c3836;
+  --bg2-dark:  #504945;
+  --bg3-dark:  #665c54;
+  --bg4-dark:  #7c6f64;
+
+  --fg-dark:  #fbf1c7;
+  --fg1-dark: #ebdbb2;
+  --fg2-dark: #d5c4a1;
+  --fg3-dark: #bdae93;
+  --fg4-dark: #a89984;
+
+  --red-dark:    #fb4934;
+  --green-dark:  #b8bb26;
+  --yellow-dark: #fabd2f;
+  --blue-dark:   #83a598;
+  --purple-dark: #d3869b;
+  --aqua-dark:   #8ec07c;
+  --gray-dark:   #928374;
+  --orange-dark: #fe8019;
+
+  --red-dim-dark:    #cc2412;
+  --green-dim-dark:  #98971a;
+  --yellow-dim-dark: #d79921;
+  --blue-dim-dark:   #458588;
+  --purple-dim-dark: #b16286;
+  --aqua-dim-dark:   #689d6a;
+  --gray-dim-dark:   #a89984;
+  --orange-dim-dark: #d65d0e;
+
+  /* Light Mode - Default */
+
+  --text-color: var(--fg1-light);
+  --background-color: var(--bg_h-light);
+  --link-color: var(--blue-light);
+  --visited-color: var(--purple-dim-light);
+  --quote-color: var(--fg4-light);
 }
 
 .dark-mode {
-  --text-color: #fbf1c7;
-  --background-color: #1d2021;
-  --link-color: #83a598;
-  --visited-color: #d3869b;
+  --text-color: var(--fg1-dark);
+  --background-color: var(--bg_h-dark);
+  --link-color: var(--blue-dark);
+  --visited-color: var(--purple-dim-dark);
+  --quote-color: var(--fg4-dark);
 }
 
 body {
   color: var(--text-color);
   background-color: var(--background-color);
   font-family: 'Avantgarde', sans-serif;
-  font-size: 125%;
+  font-size: 110%;
   line-height: 1.5;
   max-width: 45rem;
   padding: 1rem;
@@ -27,6 +100,12 @@ body {
 
 .content {
   margin-bottom: 2rem;
+}
+
+/* TEXT */
+
+blockquote {
+  color: var(--quote-color)
 }
 
 a:link {

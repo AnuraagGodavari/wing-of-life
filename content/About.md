@@ -1,0 +1,10 @@
+# About
+
+Hi, I'm Anuraag! Among many other things, I'm an artist, writer, musician, humanities nerd and sci fi fan - all in training. Wing of Life is my "super-setting," created as a playground for a myriad of story ideas I've had since as far back as high school.
+
+Wing of Life is a combination of several ideas I've had.
+- Wukong, the story about the eponymous star system trapped between three occupying tyrannical governments on the brink of war, originated in the Empire of Stars setting, where it was in a similar position under the thumb of the technofeudalistic Empire of Salvation. I wanted to make that setting semi-independent so that I could play around with it more, and so the concept of the Three Hyperpowers came up. Wukong stories are meant to echo Westerns, Pulp Adventures (a la Indiana Jones and Tintin), Political Thrillers and several other genres. It is also a fusion of Indian, East Asian, Americana, Art Deco, Western and Jazz aesthetics with an overall Dharmic/Buddhist core.
+
+- Malabar Plum's Great Mane was originally an alternate history Indian imperial state which arose out of centuries of chaos in the late medieval period. This originated from a period in my life where I was attached to the idea of a successful India (that's my heritage) able not only to stand its own against foreign powers but be internally united and Liberal. Of course, the idea of a unified Indian subcontinent is deeply strange and even offensive to many people from the other nations of the Subcontinent, so I wanted to take the LARP out of what I felt was a great story. Malabar Plum's stories are meant to be swashbucklers and war stories with aesthetics borrowing from medieval and early modern India and Southeast Asia, as well as to some extent the Victorian period in those regions.
+
+Of course, worldbuilding is essentially just coming up with data if you're not using it for anything. All of this is meant to enable storytelling, and stories are meant to take the unique kind of knowledge that is experience and make it portable. Hopefully the stories I create in this setting are interesting to you. I appreciate you stopping by.
