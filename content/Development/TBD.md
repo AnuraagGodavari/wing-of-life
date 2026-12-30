@@ -1,5 +1,9 @@
 # TBD
 
+- Website
+    - Spiffy image on front page
+    - Dictionary with definitional popups
+
 - Religion
     - New Gods, Saints, Theology for the Hinduism of the Great Mane
     - New Saints, Theology for the Zenshetra

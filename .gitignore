@@ -1,9 +1,10 @@
 .env
 notes.sqlite
-/trash/
+**/trash/**
+content/media/**
 
-/public/
-/resources/_gen/
+**/public/**
+**/resources/_gen/**
 
 hugo.exe
 hugo.linux
