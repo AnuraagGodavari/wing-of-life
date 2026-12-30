@@ -92,11 +92,11 @@
 body {
   color: var(--text-color);
   background-color: var(--background-color);
-  background-image: url("../img/Fieldrangers Icon.png"), url("../img/Jalaawatni Background.png");
-  background-size: 1000px;
+  background-image: url("../img/Jalaawatni Background.png");
+  background-size: 700px;
   background-attachment: fixed;
-  background-position: bottom left, right;
-  background-repeat: no-repeat, no-repeat;
+  background-position: bottom right;
+  background-repeat: no-repeat;
   background-blend-mode: overlay;
   font-family: 'Avantgarde', sans-serif;
   font-size: 110%;
