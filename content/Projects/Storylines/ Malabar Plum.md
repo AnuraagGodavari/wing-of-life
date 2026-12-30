@@ -1,0 +1,4 @@
+#  Malabar Plum
+Malabar Plum is set in [3500 IY](../../World/Sambalic%20Calendar.md) as the Sagara Raj, an ascendant kingdom reeling from years of invasions by the empire known as the Golam Band, fights to conquer the [Ranjha Cluster](../../Locations/Ranjha%20Cluster.md) from the latter as part of a grand campaign to unify the region known as the [Great Mane](../../Factions/States/Great%20Mane%20Raj.md). When this campaign suffers a catastrophic string of defeats leaving only the invasion force in Ranjha to survive, stranded far from home, the General in charge disobeys orders, staying in the cluster attempting to forge alliances to rescue the campaign.
+
+Malabar Plum's story is part of the history of the Wing of Life and in particular the Empire known as the [Great Mane Raj](../../Factions/States/Great%20Mane%20Raj.md), which will become one of the [Great Powers](../../Factions/States/Great%20Powers.md) in the war to dominate the Wing of Life.

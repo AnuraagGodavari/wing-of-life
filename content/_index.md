@@ -18,16 +18,20 @@ Here you can find a lay of the land. I've provided a select few good landing zon
 Newcomers should start their explorations here. Ultimately this universe is a playground for telling stories, so this would be the best introduction to the setting's elements.
 
 #### Story
-- [Overarching Story](Projects/Story/Overarching%20Story.md)
-- [Eulogy for Wukong](Projects/Story/Eulogy%20for%20Wukong.md)
-- [Malabar Plum](Projects/Story/%20Malabar%20Plum.md)
-- [Zanzibar](Projects/Story/Zanzibar.md)
+- [Technosleep](Stories/Technosleep.md)
+
+#### Storylines
+- [Overarching Story](Projects/Storylines/Overarching%20Story.md)
+- [Eulogy for Wukong](Projects/Storylines/Eulogy%20for%20Wukong.md)
+- [Malabar Plum](Projects/Storylines/%20Malabar%20Plum.md)
+- [Zanzibar](Projects/Storylines/Zanzibar.md)
 
 ### Factions
 ...
 
-### History
-- [Sambalic Calendar](History/Sambalic%20Calendar.md)
+### World
+- [Sambalic Calendar](World/Sambalic%20Calendar.md)
+- [Ilems](World/Ilems.md)
 
 ### Locations
 ...
