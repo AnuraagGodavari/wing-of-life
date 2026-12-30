@@ -1,8 +1,12 @@
 # TBD
 
 - Website
-    - Spiffy image on front page
+    - Fancy image on front page
+        - Concept: render hooks, templates
     - Dictionary with definitional popups
+        - Dictionary in an unrendered footnotes element
+    - News/new articles?
+        - Concepts: content organization, templates
 
 - Religion
     - New Gods, Saints, Theology for the Hinduism of the Great Mane

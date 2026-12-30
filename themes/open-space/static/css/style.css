@@ -73,7 +73,8 @@
   /* Light Mode - Default */
 
   --text-color: var(--fg1-light);
-  --background-color: var(--bg_h-light);
+  --background-color: var(--bg-light);
+  --content-background-color: var(--bg_h-light);
   --link-color: var(--blue-light);
   --visited-color: var(--purple-dim-light);
   --quote-color: var(--fg4-light);
@@ -81,7 +82,8 @@
 
 .dark-mode {
   --text-color: var(--fg1-dark);
-  --background-color: var(--bg_h-dark);
+  --background-color: var(--bg-dark);
+  --content-background-color: var(--bg_h-dark);
   --link-color: var(--blue-dark);
   --visited-color: var(--purple-dim-dark);
   --quote-color: var(--fg4-dark);
@@ -94,12 +96,28 @@ body {
   font-size: 110%;
   line-height: 1.5;
   max-width: 45rem;
-  padding: 1rem;
   margin: 0 auto;
 }
 
 .content {
-  margin-bottom: 2rem;
+  background-color: var(--content-background-color);
+  
+  padding: 0.5rem 2rem 1rem;
+  margin: 1rem;
+
+  border-color: var(--quote-color);
+  border-style: double;
+}
+
+header {
+  font-size: 85%;
+}
+
+footer {
+  font-size: 85%;
+  color: var(--quote-color);
+  text-align: right;
+  padding-right: 2rem;
 }
 
 /* TEXT */
