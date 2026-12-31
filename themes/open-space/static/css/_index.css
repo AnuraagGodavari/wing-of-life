@@ -1,0 +1,51 @@
+@import "style.css";
+
+#index {
+    background-color: var(--background-color);
+    padding-bottom: 5vh;
+}
+
+#index .content {
+    position: fixed;
+    top: 25%;
+    left: 25%;
+    right: 25%;
+    text-align: center;
+
+    animation: fade-out linear;
+    animation-timeline: scroll();
+
+    margin-bottom: 100vh;
+
+}
+
+/* maybe make into a div and use background image? */
+
+img {
+    display: grid;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100vh;
+    margin: auto;
+
+    mix-blend-mode: multiply;
+
+    border-style: double;
+    border-width: 5%;
+    border-color: black;
+
+    transform: translateY(100vh);
+
+    animation: fade-in linear;
+    animation-timeline: scroll();
+
+    transition: opacity 2s;
+}
+
+.dark-mode img {
+    mix-blend-mode: overlay;
+}
+
+img:hover {
+    opacity: 50%;
+}

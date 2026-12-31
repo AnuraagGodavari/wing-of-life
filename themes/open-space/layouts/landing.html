@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <link rel="stylesheet" href="{{ "css/_index.css" | relURL }}" type="text/css" media="all" />
+
+        {{ with .OutputFormats.Get "rss" -}}
+            {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
+        {{ end -}}
+
+    </head>
+
+    <body class="{{site.Params.colorscheme}}" id="index">
+
+        <main>
+
+            <div class="content">
+                {{ .Content }}
+            </div>
+
+            <a href="../">
+
+                <img src="../img/Zenshetra Icon.png" alt="Zenshetra Icon">
+            </a>
+
+        </main>
+
+    </body>
+
+    <script>
+        //Redirect
+        window.onscroll = function(ev) {
+            if ((window.innerHeight + window.scrollY) >= (document.body.offsetHeight * 2)- 100) {
+                console.log("asd");
+                setTimeout(function(){
+                    window.location.href = "../";
+                }, 2000);
+            }
+        };
+    </script>
+
+</html>
